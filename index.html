@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SUDHA S Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <header>
+        <h2>SUDHA S</h2>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#education">Education</a>
+            <a href="#experience">Experience</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+        <button onclick="toggleTheme()" class="theme-btn">🌓</button>
+    </header>
+
+    <!-- HERO -->
+    <section id="home" class="hero animate">
+        <div class="hero-content">
+
+            <img src="dp.jpeg" class="profile">
+            <h1>SUDHA S</h1>
+            <h3>ECE Student | Aspiring Software Developer | Web & Data Enthusiast</h3>
+
+            <p>
+                Passionate Electronics and Communication Engineering student with strong interest in Web Development and
+                Data Analytics.
+            </p>
+
+            <div class="buttons">
+                <a href="#projects" class="btn">View Projects</a>
+                <a href="resumee.pdf" class="btn">Download Resume</a>
+                <a href="#contact" class="btn">Contact Me</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="animate">
+        <h2>About Me</h2>
+        <p>
+            I am Sudha S, pursuing B.E ECE at SNS College of Engineering (CGPA 8.45, 2027).
+            I am passionate about software development, web technologies, and data analytics.
+            I continuously improve my skills through internships and projects.
+        </p>
+    </section>
+
+    <!-- EDUCATION -->
+    <section id="education" class="animate">
+        <h2>Education</h2>
+
+        <div class="card">
+            <h3>B.E ECE</h3>
+            <p>SNS College of Engineering</p>
+            <p>CGPA: 8.45 | 2027</p>
+        </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section id="experience" class="animate">
+        <h2>Experience</h2>
+
+        <div class="card" onclick="openCert('servicenow.jpeg')">
+            <h3>ServiceNow Virtual Intern</h3>
+            <p>February 2026</p>
+            <p>Click to view Internship Certificate 📜</p>
+        </div>
+
+        <div class="card" onclick="openCert('web.jpeg')">
+            <h3>Web Development Intern</h3>
+            <p>Bluon Tech Company</p>
+            <p>June 2025 (21 Days)</p>
+            <p>Click to view Internship Certificate 📜</p>
+        </div>
+
+        <div class="card" onclick="openCert('data.jpeg')">
+            <h3>Data Analytics Intern</h3>
+            <p>Bluon Tech Company</p>
+            <p>December 2025 (21 Days)</p>
+            <p>Click to view Internship Certificate 📜</p>
+        </div>
+
+    </section>
+
+    <div id="certModal" class="modal" onclick="closeCert()">
+        <img id="certImg">
+    </div>
+
+    <!-- SKILLS -->
+    <section id="skills" class="animate">
+        <h2>Skills</h2>
+
+        <div class="grid">
+
+            <div class="skill-card">HTML</div>
+            <div class="skill-card">CSS</div>
+            <div class="skill-card">JavaScript</div>
+            <div class="skill-card">C Programming</div>
+            <div class="skill-card">Data Analysis</div>
+            <div class="skill-card">Communication</div>
+
+        </div>
+    </section>
+
+    <section id="projects" class="animate">
+        <h2>Projects</h2>
+
+        <!-- BASIC PROJECT (WITH GITHUB LINK) -->
+        <div class="card">
+            <h3>Mini Project</h3>
+            <p>
+                Simple interactive web project
+            </p>
+
+            <a href="https://sudha-s0805.github.io/Federated-ml-platform/" target="_blank" class="btn">
+                View Project
+            </a>
+        </div>
+
+        <!-- BASIC PROJECT WITH GALLERY -->
+        <div class="card">
+            <h3>Basic Web Designs(HTML, CSS, JavaScript)</h3>
+            <p>Simple UI practice projects built during learning phase.</p>
+
+            <button class="btn" onclick="openGallery()">
+                View Designs
+            </button>
+        </div>
+
+        <div id="galleryModal" class="modal" onclick="closeGallery()">
+
+            <div class="gallery-box" onclick="event.stopPropagation()">
+
+                <img src="ui1.jpeg" alt="">
+                <img src="ui2.jpeg" alt="">
+                <img src="ui3.jpeg" alt="">
+
+                <button class="btn" onclick="closeGallery()">Close</button>
+
+            </div>
+
+    </section>
+
+    </section>
+
+    <!-- CERTIFICATIONS -->
+    <section id="certifications" class="animate">
+        <h2>Certifications</h2>
+
+        <div class="card" onclick="openCert('azure.jpeg')">
+            Azure AI Fundamentals - Microsoft
+        </div>
+
+        <div class="card" onclick="openCert('salesforce.jpeg')">
+            Salesforce Agentforce Specialist
+        </div>
+
+        <div class="card" onclick="openCert('oracle.jpeg')">
+            Oracle Cloud AI Foundation
+        </div>
+
+        <div class="card" onclick="openCert('snowflake.jpeg')">
+            SnowPro Associate - Snowflake
+        </div>
+    </section>
+
+    <div id="certModal" class="modal" onclick="closeCert()">
+        <img id="certImg">
+    </div>
+
+    <!-- CONTACT -->
+    <!-- CONTACT -->
+    <section id="contact" class="animate">
+        <h2>Contact</h2>
+
+        <div class="card">
+            <p>Email: <a href="mailto:sudhasamuthirapandi@gmail.com">sudhasamuthirapandi@gmail.com</a></p>
+
+            <p>Phone: <a href="tel:9489240181">9489240181</a></p>
+
+            <p>Location: Coimbatore, Tamil Nadu</p>
+
+            <p>
+                GitHub:
+                <a href="https://github.com/Sudha-S0805" target="_blank">
+                    github.com/Sudha-S0805
+                </a>
+            </p>
+
+            <p>
+                LinkedIn:
+                <a href="https://linkedin.com/in/sudhasamuthirapandi-s" target="_blank">
+                    Profile Link
+                </a>
+            </p>
+        </div>
+
+        <!-- OPTIONAL FORM -->
+        <form>
+            <input type="text" placeholder="Name" required>
+            <input type="email" placeholder="Email" required>
+            <textarea placeholder="Message" required></textarea>
+            <button type="submit">Send</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>© 2026 SUDHA S Portfolio</p>
+    </footer>
+
+    <!-- PROJECTS SECTION -->
+    <section id="projects" class="animate">
+        ...
+    </section>
+
+    <!-- ⭐ GALLERY MODAL -->
+    <div id="galleryModal" class="modal" onclick="closeGallery()">
+
+        <div class="gallery-box" onclick="event.stopPropagation()">
+
+            <img src="ui1.jpeg">
+            <img src="ui2.jpeg">
+            <img src="ui3.jpeg">
+
+            <button class="btn" onclick="closeGallery()">
+                Close
+            </button>
+
+        </div>
+
+    </div>
+
+    <!-- ⭐ SCRIPT (ONLY ONCE) -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>
